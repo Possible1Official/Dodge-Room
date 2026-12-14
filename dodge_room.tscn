@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://big8ras1jvqux"]
+
+[ext_resource type="Script" uid="uid://cvvfxniajh2w" path="res://dodge_room.gd" id="1_2pfy5"]
+[ext_resource type="PackedScene" uid="uid://dqyeuo7vtkyiw" path="res://player.tscn" id="1_pnjab"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a55c3"]
+size = Vector2(800, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8ixwy"]
+size = Vector2(24, 500)
+
+[node name="DodgeRoom" type="Node2D" unique_id=2133265977]
+script = ExtResource("1_2pfy5")
+
+[node name="Player" parent="." unique_id=1322186043 instance=ExtResource("1_pnjab")]
+position = Vector2(300, 300)
+
+[node name="TopWall" type="StaticBody2D" parent="." unique_id=1007257370]
+position = Vector2(576, 74)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="TopWall" unique_id=1945980144]
+shape = SubResource("RectangleShape2D_a55c3")
+
+[node name="BottomWall" type="StaticBody2D" parent="." unique_id=896345392]
+position = Vector2(576, 574)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BottomWall" unique_id=1811746424]
+shape = SubResource("RectangleShape2D_a55c3")
+
+[node name="LeftWall" type="StaticBody2D" parent="." unique_id=56319019]
+position = Vector2(176, 324)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LeftWall" unique_id=1309054105]
+shape = SubResource("RectangleShape2D_8ixwy")
+
+[node name="RightWall" type="StaticBody2D" parent="." unique_id=1982002704]
+position = Vector2(976, 324)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RightWall" unique_id=1904326711]
+shape = SubResource("RectangleShape2D_8ixwy")
+

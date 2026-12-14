@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dqyeuo7vtkyiw"]
+
+[ext_resource type="Texture2D" path="res://assets/textures/astronaut.png" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://xonj7om7eht0" path="res://player.gd" id="1_onrkg"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_a55c3"]
+radius = 19.0
+
+[node name="Player" type="CharacterBody2D" unique_id=1322186043]
+script = ExtResource("1_onrkg")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1167970487]
+scale = Vector2(3, 3)
+texture = ExtResource("1_4flbx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1635174210]
+shape = SubResource("CircleShape2D_a55c3")
